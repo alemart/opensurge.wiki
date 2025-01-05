@@ -75,7 +75,7 @@ In the above file, there are several things you will notice:
 
 Now that we've examined a sprite file and determined what each of the components do, we'll modify it so that we replace the batteries in the game with our collectibles.
 
-> ![WARNING]
+> [!WARNING]
 > Changing sprite files makes a major change to the game. Make sure to backup your sprite files before you change them, so if something goes wrong, you will be able to restore the original functionality to the game. [Read below](#modifying-sprites-the-right-way) for a better way to do it.
 
 

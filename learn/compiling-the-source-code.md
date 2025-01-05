@@ -60,7 +60,7 @@ export STRIP=$TOOLSET-strip
 Let's download Allegro 5 (source code). The most recent version of the library can be found at [liballeg.org](http://liballeg.org). In this example, we're using Allegro 5.2.8.
 
 ```sh
-wget <https://github.com/liballeg/allegro5/releases/download/5.2.8.0/allegro-5.2.8.0.tar.gz>  
+wget https://github.com/liballeg/allegro5/releases/download/5.2.8.0/allegro-5.2.8.0.tar.gz  
 tar xvzf allegro-5.2.8.0.tar.gz  
 cd allegro-5.2.8.0
 ```
@@ -106,7 +106,7 @@ Now we're ready to compile the dependencies.
 zlib can be obtained from <http://zlib.net>
 
 ```sh
-wget <https://zlib.net/zlib-1.2.13.tar.gz>  
+wget https://zlib.net/zlib-1.2.13.tar.gz  
 tar xvzf zlib-1.2.13.tar.gz && cd zlib-1.2.13  
 # ./configure --prefix=$ALLEGRO_DEPS_FOLDER --static && make # skip this (not win32)  
 sed -e s/"PREFIX ="/"PREFIX = ${TOOLSET}-"/ -i win32/Makefile.gcc  
@@ -123,7 +123,7 @@ cd ..
 libpng can be obtained from <http://libpng.org>
 
 ```sh
-wget <https://downloads.sourceforge.net/project/libpng/libpng16/1.6.38/libpng-1.6.38.tar.gz>  
+wget https://downloads.sourceforge.net/project/libpng/libpng16/1.6.38/libpng-1.6.38.tar.gz  
 tar xvzf libpng-1.6.38.tar.gz && cd libpng-1.6.38  
 ./configure --host=$TOOLSET --target=$TOOLSET --prefix=$ALLEGRO_DEPS_FOLDER --disable-shared --enable-static  
 make  
@@ -136,7 +136,7 @@ cd ..
 The FreeType library can be obtained from <http://freetype.org>
 
 ```sh
-wget <http://downloads.sourceforge.net/project/freetype/freetype2/2.12.1/freetype-2.12.1.tar.gz>  
+wget http://downloads.sourceforge.net/project/freetype/freetype2/2.12.1/freetype-2.12.1.tar.gz  
 tar xvzf freetype-2.12.1.tar.gz && cd freetype-2.12.1  
 ./configure --host=$TOOLSET --target=$TOOLSET --prefix=$ALLEGRO_DEPS_FOLDER --disable-shared --enable-static \  
   --without-png --without-zlib --without-harfbuzz --with-bzip2=no --with-brotli=no  
@@ -150,7 +150,7 @@ cd ..
 We'll be using libjpeg: <http://www.ijg.org>
 
 ```sh
-wget <https://www.ijg.org/files/jpegsrc.v9e.tar.gz>  
+wget https://www.ijg.org/files/jpegsrc.v9e.tar.gz  
 tar xvzf jpegsrc.v9e.tar.gz && cd jpeg-9e  
 ./configure --host=$TOOLSET --target=$TOOLSET --prefix=$ALLEGRO_DEPS_FOLDER --disable-shared --enable-static  
 make  
@@ -165,7 +165,7 @@ You may alternatively use [libjpeg-turbo](http://libjpeg-turbo.org).
 libogg can be obtained from <http://xiph.org>
 
 ```sh
-wget <http://downloads.xiph.org/releases/ogg/libogg-1.3.5.tar.gz>  
+wget http://downloads.xiph.org/releases/ogg/libogg-1.3.5.tar.gz  
 tar xvzf libogg-1.3.5.tar.gz && cd libogg-1.3.5  
 # sed -e s/"-mno-ieee-fp"/""/g -i ./configure # skip this (clang only, x86)  
 ./configure --host=$TOOLSET --target=$TOOLSET --prefix=$ALLEGRO_DEPS_FOLDER --disable-shared --enable-static  
@@ -179,7 +179,7 @@ cd ..
 libvorbis can also be obtained from <http://xiph.org>
 
 ```sh
-wget <http://downloads.xiph.org/releases/vorbis/libvorbis-1.3.7.tar.gz>  
+wget http://downloads.xiph.org/releases/vorbis/libvorbis-1.3.7.tar.gz  
 tar xvzf libvorbis-1.3.7.tar.gz && cd libvorbis-1.3.7  
 # sed -e s/"-mno-ieee-fp"/""/g -i ./configure # skip this (clang only, x86)  
 ./configure --host=$TOOLSET --target=$TOOLSET --prefix=$ALLEGRO_DEPS_FOLDER --disable-shared --enable-static \  
@@ -195,7 +195,7 @@ cd ..
 libphysfs can be downloaded from <https://github.com/icculus/physfs/>
 
 ```sh
-wget <https://github.com/icculus/physfs/archive/refs/tags/release-3.2.0.tar.gz>  
+wget https://github.com/icculus/physfs/archive/refs/tags/release-3.2.0.tar.gz  
 tar xvzf release-3.2.0.tar.gz && cd physfs-release-3.2.0  
 mkdir build && cd build  
 cmake .. -DCMAKE_INSTALL_PREFIX=$ALLEGRO_DEPS_FOLDER \  
@@ -215,7 +215,7 @@ Other libraries such as: libflac, libdumb, libopus, libtheora can be added to Al
 libopenal is required on OSX, but optional otherwise. We'll be cross-compiling OpenAL Soft, a software implementation of the OpenAL API. It's available at <https://kcat.strangesoft.net/>
 
 ```sh
-wget <https://kcat.strangesoft.net/openal-releases/openal-soft-1.17.2.tar.bz2>  
+wget https://kcat.strangesoft.net/openal-releases/openal-soft-1.17.2.tar.bz2  
 tar xvjf openal-soft-1.17.2.tar.bz2 && pushd openal-soft-1.17.2/build  
 cmake .. -DCMAKE_SYSTEM_NAME=Windows -DCMAKE_C_COMPILER=$(which $CC) -DCMAKE_CXX_COMPILER=$(which $CXX) \  
   -DCMAKE_FIND_ROOT_PATH=$TOOLCHAIN -DCMAKE_FIND_ROOT_PATH_MODE_PROGRAM=NEVER -DCMAKE_FIND_ROOT_PATH_MODE_LIBRARY=ONLY \  
@@ -261,7 +261,7 @@ sudo make install
 popd
 ```
 
-> ![TIP]
+> [!TIP]
 > You may install SurgeScript into a non-standard folder by modifying `CMAKE_INSTALL_PREFIX` (via the command-line or using ccmake | cmake-gui). However, we cover only the default setup in this guide.
 
 ### Compile Open Surge

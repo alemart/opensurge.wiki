@@ -28,9 +28,10 @@ We may accept your translation provided that the project [hasn't been translated
 
 If you find that a translation for your language already exists (made by someone else), but is currently incomplete or can be improved, you are welcome to send a patch as well. Your help is greatly appreciated!
 
-**Important:** use UTF-8 encoding. In your text editor, select UTF-8 without [BOM](http://en.wikipedia.org/wiki/Byte_order_mark) (if available).
+> [!IMPORTANT]
+> Use UTF-8 encoding. In your text editor, select UTF-8 without [BOM](http://en.wikipedia.org/wiki/Byte_order_mark) (if available).
 
-> ![TIP]
+> [!TIP]
 > To help you test all texts during gameplay, you may open the secret debug screen. In the options screen, highlight "Stage select", press RIGHT 3 times. Next, enter the Developer Mode. You'll see a list displaying all level files.
 
 How to translate

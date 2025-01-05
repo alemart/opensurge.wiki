@@ -383,5 +383,5 @@ Whenever the player enters in the rectangle described by `xpos`, `ypos`, `width`
 
 `dialogbox 190 2400 200 200 "WELCOME" "Welcome to the Dark Forest, a place where everybody enters but nobody leaves."`
 
-> ![TIP]
+> [!TIP]
 > Use an Event Trigger to display a message instead. Native message boxes are not as flexible as what you can do with scripting nowadays. With the dialogbox command, you can only create dialog boxes, but with Event Triggers you can do much more, due to the fact that they are more flexible.
