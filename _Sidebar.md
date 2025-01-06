@@ -11,17 +11,17 @@
 * [Backgrounds](backgrounds)
 * [Characters](characters)
 * [Quests](quests)
-* [Fonts](fonts)
+* [Level design](level-design)
 # Scripting
 * [Setup scripts](setup-scripts)
 * [SurgeScript](https://docs.opensurge2d.org)
-# Guides
 * [Video lessons](https://youtube.com/alemart88)
-* [Level design](level-design)
-* [Translations](translation-guide)
-* [Upgrading](upgrading-the-engine)
 # Misc
+* [Fonts](fonts)
+* [Translations](translation-guide)
 * [Controls](user-input)
 * [Musics](musics)
 * [Sounds](sound-effects)
+* [Level format](level-specification)
+* [Upgrading](upgrading-the-engine)
 * [Compiling](compiling-the-source-code)
