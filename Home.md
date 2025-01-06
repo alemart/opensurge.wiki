@@ -5,7 +5,7 @@ Open Surge Wiki
 
 **Welcome to the wiki!**
 
-### Play
+### Game
 
 - [Download the game](https://opensurge2d.org)
 - [Join the community](https://discord.gg/w8JqM7m)
