@@ -365,7 +365,7 @@ behavior MARKER
 
 ### angle
 
-**The `angle` parameter is deprecated and should no longer be used.** It's ignored by current versions of the engine. It was used in the legacy version of Open Surge, 0.2.0,
+**The `angle` parameter is deprecated and should no longer be used.** It's ignored by current versions of the engine. It was used in the legacy version of Open Surge, 0.2.0.
 
 The `angle` parameter told the engine whether the brick was a floor, a wall, a ceiling, or a slope. 0º was usually flat ground, 90º a right wall, 180º a ceiling and 270º a left wall. Anything in between these values were slopes.
 
