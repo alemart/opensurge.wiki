@@ -1,4 +1,5 @@
 <img src="img/logo.png" alt="Surge" align="right">
+
 Open Surge Wiki
 ===============
 
