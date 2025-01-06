@@ -42,7 +42,9 @@ Nowadays the engine support collision masks. This was not the case when JBlocks 
 
 ### Troubleshooting
 
-When I double-click the file, nothing happens! In this case, check if you have installed latest Java Runtime. If after installing it you can't start the program, then:
+**Q: When I double-click the file, nothing happens!**
+
+A: In this case, check if you have installed latest Java Runtime. If after installing it you can't start the program, then:
 
 - Open a terminal
 - Go to the folder where JBlocks.jar is located
