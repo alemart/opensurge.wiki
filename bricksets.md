@@ -4,7 +4,7 @@ Bricksets
 Definitions
 -----------
 
-![Bricks being displayed in the level editor](img/brick-palette.png)
+![Bricks being displayed in the level editor](/images/brick-palette.png)
 
 In Open Surge, levels are built using elements called **bricks**. A brick is a reusable scenery element. Bricks may be: blocks, floors, walls, ceilings, movable platforms, trees, plants, decorative objects, and so on. Bricks are like tiles, but more flexible:
 
@@ -16,7 +16,7 @@ Bricks are imported into Open Surge via a **brickset**. If you want to create ne
 
 ### The brickset image
 
-![A brickset image](img/brickset-sunshine.png)
+![A brickset image](/images/brickset-sunshine.png)
 
 No brickset would ever exist without the image in which the bricks are drawn. This image features the artwork and may be organized in many ways. It's recommended to align the bricks to a 16x16 grid. This makes things convenient when designing levels and when creating the brickset script.
 
@@ -53,8 +53,8 @@ Creating new scenery is related to creating new artwork. You may create the artw
 Design guidelines
 -----------------
 
-![A brickset created using these guidelines](img/brickset-waterworks.png)
-![Collision mask of a brickset](img/brickset-waterworks-mask.png)
+![A brickset created using these guidelines](/images/brickset-waterworks.png)
+![Collision mask of a brickset](/images/brickset-waterworks-mask.png)
 
 While you have great flexibility to design your brickset, experience shows that certain approaches work better than others. We present guidelines that increase the likelihood of creating a brickset that easy to use and easy to create.
 
@@ -85,7 +85,7 @@ If you follow these guidelines, writing the brickset script (.brk file) will be 
 Using automated tools
 ---------------------
 
-Brickset scripts can be written manually or can be generated automatically using tools such as the [Quick Brickset Editor](../tools/quick-brickset-editor.md). Although written years ago, [JBlocks](../tools/jblocks.md) and the [Brickset Editor Tool](https://sourceforge.net/projects/opensncbrickset/) can still be used today.
+Brickset scripts can be written manually or can be generated automatically using tools such as the [Quick Brickset Editor](quick-brickset-editor). Although written years ago, [JBlocks](jblocks) and the [Brickset Editor Tool](https://sourceforge.net/projects/opensncbrickset/) can still be used today.
 
 Writing the brickset
 --------------------
@@ -126,7 +126,7 @@ We'll now cover the brick parameters.
 
 ### sprite
 
-The `sprite` block describes the graphical properties of the brick - how it's going to be displayed on the screen. For more information, read the [Sprites](sprites.md) page.
+The `sprite` block describes the graphical properties of the brick - how it's going to be displayed on the screen. For more information, read the [Sprites](sprites) page.
 
 ### type
 
@@ -136,8 +136,8 @@ The `type` will tell the physics core how to handle collisions with this brick.
 
 `SOLID` means: a solid brick. You can't go through them.
 
-![Solid brick](img/brick-solid1.png)
-![You can't go through it](img/brick-solid2.png)
+![Solid brick](/images/brick-solid1.png)
+![You can't go through it](/images/brick-solid2.png)
 
 > [!NOTE]
 > In versions of the engine prior to 0.5.0, the solid brick type was called OBSTACLE.
@@ -146,18 +146,18 @@ The `type` will tell the physics core how to handle collisions with this brick.
 
 `PASSABLE` means: you can pass through it. It's a non-solid brick, meaning that it doesn't affect collisions. Many scenery elements are passable bricks.
 
-![The bushes are passable bricks](img/brick-passable.png)
+![The bushes are passable bricks](/images/brick-passable.png)
 
 #### CLOUD
 
 `CLOUD` means: you can go to the top of it from below, but not the opposite. Cloud bricks are also known as "one-way platforms".
 
-![The rock is a cloud brick](img/brick-cloud1.png)
-![See? You can step on top of it](img/brick-cloud2.png)
+![The rock is a cloud brick](/images/brick-cloud1.png)
+![See? You can step on top of it](/images/brick-cloud2.png)
 
 ### mask
 
-![Collision mask](img/brickset-sunshine-mask.png)
+![Collision mask](/images/brickset-sunshine-mask.png)
 
 A collision mask is a mechanism that specifies which parts of the bricks are solid and which parts aren't. This gives you a finer amount of control regarding how the collisions should be handled. Example: if you have a "grass" brick with lots of "spikes" on the top, most likely you don't want the "spiky" artifacts to affect the collisions. **Collision masks must always be smooth and should not have any "holes".**
 
@@ -241,7 +241,7 @@ An optional orientation parameter may be specified:
 - If `orientation` is non-negative (e.g., `orientation` = 1), the brick collapses from the right to the left (default)
 - If `orientation` is negative (e.g., `orientation` = -1), the brick collapses from the left to the right
 
-![The brick collapses](img/brick-fall.png)
+![The brick collapses](/images/brick-fall.png)
 
 #### BREAKABLE
 
@@ -254,7 +254,7 @@ type SOLID
 behavior BREAKABLE 5 5
 ```
 
-![Breakable bricks](img/brick-breakable.png)
+![Breakable bricks](/images/brick-breakable.png)
 
 #### SMASHABLE
 
@@ -269,7 +269,7 @@ type SOLID
 behavior SMASHABLE 2 1
 ```
 
-![Smashable brick](img/brick-smashable.png)
+![Smashable brick](/images/brick-smashable.png)
 
 #### FLOAT
 
@@ -286,7 +286,7 @@ type SOLID
 behavior FLOAT
 ```
 
-![Floating platform](img/brick-float.png)
+![Floating platform](/images/brick-float.png)
 
 #### CIRCULAR
 
@@ -319,8 +319,8 @@ type CLOUD
 behavior CIRCULAR 128 128 0.25 0.25 180
 ```
 
-![Moving platform](img/brick-circular1.png)
-![Another example](img/brick-circular2.png)
+![Moving platform](/images/brick-circular1.png)
+![Another example](/images/brick-circular2.png)
 
 #### PENDULAR
 
@@ -349,8 +349,8 @@ type CLOUD
 behavior PENDULAR 128 0.25 180
 ```
 
-![Pendular brick](img/brick-pendular1.png)
-![Can you see the movement?](img/brick-pendular2.png)
+![Pendular brick](/images/brick-pendular1.png)
+![Can you see the movement?](/images/brick-pendular2.png)
 
 #### MARKER
 

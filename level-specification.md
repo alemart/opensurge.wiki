@@ -6,7 +6,7 @@ Introduction
 
 This document presents the specification of level files (.lev). You will not learn how to make a level here. This will present you documentation that teaches you how Open Surge levels work and how can you use them to make your own games.
 
-**ATTENTION!** If you just want to learn how to make a level, follow this link: [How to make a level](how-to-make-a-level.md). Also read [Level Design Document](level-design-document.md) for tips on how to make great levels.
+**ATTENTION!** If you just want to learn how to make a level, follow this link: [How to make a level](how-to-make-a-level). Also read [Level Design Document](level-design-document) for tips on how to make great levels.
 
 Definition
 ----------
@@ -38,7 +38,7 @@ Levels objects are basically of two types:
 
 Bricks are level objects that are static: they can be platforms, walls, decorative objects (like trees or plants), breakable walls, and so on.
 
-A detailed documentation about bricks can be found at: [Bricksets](bricksets.md).
+A detailed documentation about bricks can be found at: [Bricksets](bricksets).
 
 #### Entities
 
@@ -52,13 +52,13 @@ To create new entities, [learn SurgeScript](http://docs.opensurge2d.org).
 
 A background is some image or animation that is displayed behind everything else. It could be some nice mountains in a far distance, a city with falling snow, or some nice moving texture for a menu screen.
 
-Backgrounds have their own [specification](backgrounds.md).
+Backgrounds have their own [specification](backgrounds).
 
 #### Groups of objects
 
 In order to make level design simpler, we have invented the concept of groups of objects. You can pack up many level objects together and work with them in the level editor as if they were one.
 
-Read more about groups of objects at [Groups](groups.md).
+Read more about groups of objects at [Groups](groups).
 
 ### Legacy elements
 
@@ -81,9 +81,9 @@ The Open Surge Engine was not always very modifiable. In the beginning, the most
 
 Nowadays the Open Surge Engine is much more customizable, and the built-in level editor has gained much power. However, it has retained its principles: it is still very simple to learn and to use.
 
-Whenever you're playing on any level, press F12 to activate/deactivate the editor. See also: [How to make a level](how-to-make-a-level.md).
+Whenever you're playing on any level, press F12 to activate/deactivate the editor. See also: [How to make a level](how-to-make-a-level).
 
-![Level editor](img/editor.png)
+![Level editor](/images/editor.png)
 
 Commands
 --------
@@ -173,7 +173,7 @@ If the level is set to `readonly`, the user will not be able to access the level
 
 **Since:** 0.1.0
 
-Tells the engine which [brickset](bricksets.md) to use in this level. Example:
+Tells the engine which [brickset](bricksets) to use in this level. Example:
 
 `theme "themes/template.brk"`
 
@@ -183,7 +183,7 @@ Tells the engine which [brickset](bricksets.md) to use in this level. Example:
 
 **Since:** 0.1.0
 
-Tells the engine which [background theme](backgrounds.md) to use in this level. Example:
+Tells the engine which [background theme](backgrounds) to use in this level. Example:
 
 `bgtheme "themes/template.bg"`
 
@@ -193,7 +193,7 @@ Tells the engine which [background theme](backgrounds.md) to use in this level. 
 
 **Since:** 0.1.2
 
-This property is optional. If you specify it, the engine will play the specified song, looping it when it's over. [Musics](musics.md) must be in the .ogg format. Example:
+This property is optional. If you specify it, the engine will play the specified song, looping it when it's over. [Musics](musics) must be in the .ogg format. Example:
 
 `music "musics/title.ogg"`
 
@@ -228,7 +228,7 @@ Examples:
 
 **Since:** 0.2.0
 
-The `players` command takes one or more parameters. It will create the list of [characters](characters.md) specified on the list. If no `players` command is specified, then Surge, Neon and Charge will be spawned by default.
+The `players` command takes one or more parameters. It will create the list of [characters](characters) specified on the list. If no `players` command is specified, then Surge, Neon and Charge will be spawned by default.
 
 Examples:
 
@@ -367,7 +367,7 @@ Objects created with legacy scripting whose name start with a "." (examples: *.h
 
 **Deprecated since:** 0.5.0
 
-Tells the engine which [group collection](groups.md) to use in this level. Example:
+Tells the engine which [group collection](groups) to use in this level. Example:
 
 `grouptheme "themes/template.grp"`
 

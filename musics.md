@@ -6,7 +6,7 @@ Overview
 
 Musics in Open Surge are stored in the **musics/** directory. The accepted format is ogg/vorbis (.ogg). To use play music ingame, you can:
 
-- Change the `music` line in your level file (.lev). This is the usual choice. See also: [Level specification](level-specification.md#music).
+- Change the `music` line in your level file (.lev). This is the usual choice. See also: [Level specification](level-specification#music).
 - Create an object that plays music: use [scripting](http://docs.opensurge2d.org).
 
 Recommended specifications

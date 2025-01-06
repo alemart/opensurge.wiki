@@ -105,17 +105,17 @@ LEV_DEMO_3                  "<color=$COLOR_TITLE>Unleash your creativity!</color
 
 This is the result:
 
-![The message displayed in the game](img/translation-message.png)
+![The message displayed in the game](/images/translation-message.png)
 
 ### Adding new glyphs
 
-It's possible that the default fonts shipped with the game do not include the glyphs required to translate the game to your language. If this is the case, you will need to add a new font that include those glyphs. Article [Fonts](learn/fonts.md#multilingual-support) describes in detail how to add new fonts to the game and how to configure them for your translation.
+It's possible that the default fonts shipped with the game do not include the glyphs required to translate the game to your language. If this is the case, you will need to add a new font that include those glyphs. Article [Fonts](fonts#multilingual-support) describes in detail how to add new fonts to the game and how to configure them for your translation.
 
-![Game menu in Korean](img/translation-multilingual.png)
+![Game menu in Korean](/images/translation-multilingual.png)
 
 ### Country flags
 
-In order to add a country flag to the language setting of the options screen, edit file **sprites/ui/flag_icons.spr**. Refer to the [Sprites](learn/sprites.md) article for details on how to edit sprites.
+In order to add a country flag to the language setting of the options screen, edit file **sprites/ui/flag_icons.spr**. Refer to the [Sprites](sprites) article for details on how to edit sprites.
 
 Language extensions
 -------------------

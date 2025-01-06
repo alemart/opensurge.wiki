@@ -4,16 +4,16 @@ Open Surge Wiki
 MODs
 ----
 
-- [Introduction to Modding](learn/introduction.md)
-- [How to create a level](learn/how-to-make-a-level.md)
+- [Introduction to Modding](introduction)
+- [How to create a level](how-to-make-a-level)
 - [Learn SurgeScript](https://docs.opensurge2d.org)
 
 Cookbooks
 ---------
 
-- [Translation guide](learn/translation-guide.md)
-- [Upgrading the engine](learn/upgrading-the-engine.md)
-- [Compiling the source code](learn/compiling-the-source-code.png)
+- [Translation guide](translation-guide)
+- [Upgrading the engine](upgrading-the-engine)
+- [Compiling the source code](compiling-the-source-code.png)
 
 Links
 -----

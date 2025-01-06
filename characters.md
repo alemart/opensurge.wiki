@@ -17,7 +17,7 @@ Character files are used to specify the following data:
 
 - the name of the character;
 - the `multipliers`. These values are used to specify how fast a character runs, how high it jumps, how fast it accelerates, etc. For example, if you set the acceleration to one, it will accelerate by the default rate (set by the game engine). If you set it to two, it will accelerate two times faster than that. If you set it to 0.5, it will accelerate by half of the default rate, and so on. By default, all the multipliers are set to 1.0;
-- the `animations` for each action the character performs: walk, run, jump, etc., as well as the sprite name. See also: [Sprites](sprites.md);
+- the `animations` for each action the character performs: walk, run, jump, etc., as well as the sprite name. See also: [Sprites](sprites);
 - the `samples` or sound effects this character uses: jump, brake, etc.;
 - the `abilities` this character has: roll, charge, etc.;
 - optionally, the name of one or more `companions`, a.k.a. companion objects. If defined, companion objects can be used to give custom abilities to characters.
@@ -109,7 +109,7 @@ Save the file and open the level. You should be able to play as Tux the Penguin.
 
 `players "Surge" "Tux"`
 
-Save the file and open the level again. You should see two playable characters: Surge and Tux. For more information, refer to: [Level specification - players](level-specification.md#players).
+Save the file and open the level again. You should see two playable characters: Surge and Tux. For more information, refer to: [Level specification - players](level-specification#players).
 
 ### Creating custom abilities
 
@@ -205,18 +205,18 @@ What custom abilities can you add? Whatever you can imagine! Swimming, flying, c
 Example 2: Speedy the Rollerskater
 ----------------------------------
 
-![Speedy the Rolllerskater is swimming](img/character-speedy-swimming.png)
+![Speedy the Rolllerskater is swimming](/images/character-speedy-swimming.png)
 
 We now present [Speedy the Rollerskater](https://gamejolt.com/games/speedy-the-rollerskater/643064), an original character created by community member Synfigmaster91. In addition to the basic abilities of braking, rolling, etc., Speedy has a special ability of his own: he can swim. The following files are relevant to this character:
 
 - **the spritesheet:** a png image featuring the animations of the sprite. In the image below, the sprites are aligned to a 64x64 grid.
-- **the sprite script:** a spr file that describes how the animations are laid out in the spritesheet. Read the [Sprites](sprites.md) page for more information on the subject.
+- **the sprite script:** a spr file that describes how the animations are laid out in the spritesheet. Read the [Sprites](sprites) page for more information on the subject.
 - **the character file:** a chr file that describes the character in the way we have just seen.
 - **the SurgeScript file(s):** these are ss scripts that add new traits to the character - the swimming ability is an example. Inventing new special abilities requires a more in-depth knowledge of the engine and is beyond the scope of this article. If you're interested, you can [learn SurgeScript](http://docs.opensurge2d.org).
 
 *File: sprites/speedy.png*
 
-![Speedy the Rollerskater by Synfigmaster91 (CC-BY 3.0)](img/character-speedy.png)
+![Speedy the Rollerskater by Synfigmaster91 (CC-BY 3.0)](/images/character-speedy.png)
 
 *File: sprites/players/speedy.spr*
 

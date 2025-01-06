@@ -4,7 +4,7 @@ Quick Brickset Editor
 Overview
 --------
 
-The Quick Brickset Editor lets you quickly create [bricksets](../learn/bricksets.md). With its simple to understand interface, creating a brickset is a matter of minutes. It generates the brickset scripts (.brk files) automatically. Use the link below to access it:
+The Quick Brickset Editor lets you quickly create [bricksets](bricksets). With its simple to understand interface, creating a brickset is a matter of minutes. It generates the brickset scripts (.brk files) automatically. Use the link below to access it:
 
 - [Quick Brickset Editor](https://docs.google.com/spreadsheets/d/1E7-SY2UqO3PrfHkY8Xz8OguxxluFhgEAD7rOoldQxEA/edit?usp=sharing)
 
@@ -14,8 +14,8 @@ The example below is a large brickset with animations, special behaviors and mor
 
 - [Waterworks Zone Example](https://docs.google.com/spreadsheets/d/1_PsvCNw0XdwY3r-Z6bud1ieszi8_N1f0S9B9X8eTUUs/edit?usp=sharing)
 
-![The Viewer tab](img/quick-brickset-editor1.png)
-![Waterworks Zone Example](img/quick-brickset-editor2.png)
+![The Viewer tab](/images/quick-brickset-editor1.png)
+![Waterworks Zone Example](/images/quick-brickset-editor2.png)
 
 Usage
 -----

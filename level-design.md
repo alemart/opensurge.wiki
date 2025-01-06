@@ -1,7 +1,7 @@
 Level Design Document
 =====================
 
-We enumerate a set of principles and guidelines for levels built for Open Surge. Even though level design is not an exact science, the idea behind this article is to empower and direct the creative and artistic efforts involved in the design process. Modders and other game developers can also benefit greatly from the ideas described in this document, as many of the findings apply to the level design of platformers in general. See also: [how to use the level editor](how-to-make-a-level.md).
+We enumerate a set of principles and guidelines for levels built for Open Surge. Even though level design is not an exact science, the idea behind this article is to empower and direct the creative and artistic efforts involved in the design process. Modders and other game developers can also benefit greatly from the ideas described in this document, as many of the findings apply to the level design of platformers in general. See also: [how to use the level editor](how-to-make-a-level).
 
 Motivation
 ----------

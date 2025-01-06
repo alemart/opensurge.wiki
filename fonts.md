@@ -24,7 +24,7 @@ There are two kinds of bitmap fonts: monospaced and flexible.
 
 A monospaced bitmap font is a font in which all characters have the same size. Example:
 
-![A monospaced bitmap font by Clint Bellanger (CC0)](img/font-monospace.png)
+![A monospaced bitmap font by Clint Bellanger (CC0)](/images/font-monospace.png)
 
 You may then open a simple text editor and save the following script to fonts/small.fnt (this file name doesn't affect the font):
 
@@ -51,7 +51,7 @@ font "small"
 
 Since Open Surge 0.5.0, you may also work with flexible fonts: bitmap fonts having characters of different sizes. You must specify the rectangle of each character individually. Although these fonts require a denser definition script, they usually provide more aesthetically pleasing results.
 
-![Good Neighbors font by Clint Bellanger (CC0)](img/font-good-neighbors.png)
+![Good Neighbors font by Clint Bellanger (CC0)](/images/font-good-neighbors.png)
 
 In the example below, the parameters are as follows:
 
@@ -398,7 +398,7 @@ font "dejavu"
 
 Some languages use glyphs that are not available in generic True-Type fonts. For example, there are languages spoken in Asian countries that fit this category. Open Surge can change the fonts dynamically, so it renders different fonts for different languages.
 
-Each language has an ID defined at the `LANG_ID` entry in the [language file](translation-guide.md). For example, *ko_KR* stands for Korean. The script below defines a font called *multilang* that loads GothicA1-Bold.ttf for Korean, or Ubuntu-B.ttf for any other language.
+Each language has an ID defined at the `LANG_ID` entry in the [language file](translation-guide). For example, *ko_KR* stands for Korean. The script below defines a font called *multilang* that loads GothicA1-Bold.ttf for Korean, or Ubuntu-B.ttf for any other language.
 
 ```
 // General definition  
@@ -426,13 +426,13 @@ font "multilang" for "ko_KR"
 }
 ```
 
-In addition, you may set different font sizes for different languages. This may be useful when [translating the game](translation-guide.md).
+In addition, you may set different font sizes for different languages. This may be useful when [translating the game](translation-guide).
 
 Multilingual support is available since Open Surge 0.5.1.
 
-![Game menu in Korean](img/translation-multilingual.png)
+![Game menu in Korean](/images/translation-multilingual.png)
 
 Adding and modifying text
 -------------------------
 
-In order to add and modify text to your game, you should use language files. For more information, refer to the [Translation Guide](translation-guide.md) - particularly the **language extensions** section.
+In order to add and modify text to your game, you should use language files. For more information, refer to the [Translation Guide](translation-guide) - particularly the **language extensions** section.

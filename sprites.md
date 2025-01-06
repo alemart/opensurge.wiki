@@ -18,7 +18,7 @@ How to create and modify sprites
 
 We'll learn by example. Consider the following *spritesheet*:
 
-![Batteries by svgmovement](img/sprite-batteries.png)
+![Batteries by svgmovement](/images/sprite-batteries.png)
 
 Batteries are used as collectible elements in the game.
 
@@ -79,7 +79,7 @@ Now that we've examined a sprite file and determined what each of the components
 > Changing sprite files makes a major change to the game. Make sure to backup your sprite files before you change them, so if something goes wrong, you will be able to restore the original functionality to the game. [Read below](#modifying-sprites-the-right-way) for a better way to do it.
 
 
-![Collectibles by lunarrush](img/sprite-collectibles.png)
+![Collectibles by lunarrush](/images/sprite-collectibles.png)
 
 We'll now edit sprites/items/collectibles.spr and modify the Collectible sprite:
 
@@ -130,7 +130,7 @@ Modifying sprites The Right Way™
 
 ### Overriding sprites
 
-While it's tempting to modify the sprites simply by editing the original .spr files that are shipped with Open Surge (due to the simplicity of the process), this introduce an issue: you'll lose your changes as soon as you [upgrade the engine](upgrading-the-engine.md). Not only that: you'll also lose the original sprites.
+While it's tempting to modify the sprites simply by editing the original .spr files that are shipped with Open Surge (due to the simplicity of the process), this introduce an issue: you'll lose your changes as soon as you [upgrade the engine](upgrading-the-engine). Not only that: you'll also lose the original sprites.
 
 Open Surge version 0.5.2 introduced a special folder, **sprites/overrides/**. Sprites defined in this folder override sprites defined elsewhere.
 
@@ -209,9 +209,9 @@ sprite "Power Pluggy"
 }
 ```
 
-![Power Pluggy by Alexandre](img/sprite-power-pluggy1.png)
+![Power Pluggy by Alexandre](/images/sprite-power-pluggy1.png)
 
 Let's see it in action ;)
 
-![Power Pluggy in action!](img/sprite-power-pluggy2.png)
-![See how it rotates?](img/sprite-power-pluggy3.png)
+![Power Pluggy in action!](/images/sprite-power-pluggy2.png)
+![See how it rotates?](/images/sprite-power-pluggy3.png)

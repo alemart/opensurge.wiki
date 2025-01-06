@@ -100,11 +100,11 @@ Troubleshooting
 
 ### I lost some of my sprites
 
-Have you modified the original image files that are shipped with Open Surge? Create new image files for your modifications and use the sprites/overrides/ folder. Read the [Sprites](sprites.md) page for instructions on how to properly replace the sprites in a upgrade-friendly manner.
+Have you modified the original image files that are shipped with Open Surge? Create new image files for your modifications and use the sprites/overrides/ folder. Read the [Sprites](sprites) page for instructions on how to properly replace the sprites in a upgrade-friendly manner.
 
 ### I lost some of my texts
 
-Have you modified the original translation files (example: languages/english.lng) that are shipped with Open Surge? Use the languages/extends/ folder to add new texts or modify the existing ones. Read the [Translation Guide](translation-guide.md) page for instructions on how to properly replace the texts in a upgrade-friendly manner.
+Have you modified the original translation files (example: languages/english.lng) that are shipped with Open Surge? Use the languages/extends/ folder to add new texts or modify the existing ones. Read the [Translation Guide](translation-guide) page for instructions on how to properly replace the texts in a upgrade-friendly manner.
 
 ### The engine crashes with an error
 

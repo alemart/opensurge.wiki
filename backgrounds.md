@@ -22,7 +22,7 @@ My first background
 
 Assuming you have already chosen an image for your background, we will use the one below as reference:
 
-![images/sunshinesky.png (design by KZR)](img/background-sunshinesky.png)
+![images/sunshinesky.png (design by KZR)](/images/background-sunshinesky.png)
 
 Now open your text editor, start a new file, and you may want to add this to the start:
 
@@ -99,9 +99,9 @@ Here is a more advanced background with parallax scrolling and rain:
 
 | Images |
 | ------ |
-| ![images/rain.png](img/background-rain.png) |
-| ![images/darkforestbg.png](img/background-darkforestbg.png) |
-| ![images/darkforestsky.png](img/background-darkforestsky.png) |
+| ![images/rain.png](/images/background-rain.png) |
+| ![images/darkforestbg.png](/images/background-darkforestbg.png) |
+| ![images/darkforestsky.png](/images/background-darkforestsky.png) |
 
 ```
 // Open Surge Background  
@@ -311,7 +311,7 @@ Available behaviors are:
 
 ### sprite
 
-The sprite section in a `background { ... }` block is used to tell the game engine how the layer looks like graphically. Refer to: [Sprites](sprites.md)
+The sprite section in a `background { ... }` block is used to tell the game engine how the layer looks like graphically. Refer to: [Sprites](sprites)
 
 ### zindex
 

@@ -13,7 +13,7 @@ This is a quick practical introduction to the built-in Level Editor. You'll be a
 > [!TIP]
 > Prefer using the latest stable release of the Open Surge Engine to make a game.
 
-![Welcome to the Level Editor!](img/editor-screenshot1.png)
+![Welcome to the Level Editor!](/images/editor-screenshot1.png)
 
 ### Level files
 
@@ -64,7 +64,7 @@ On GNU/Linux, it may be:
 - in $XDG_DATA_HOME/opensurge/
     - usually, this is ~/.local/share/opensurge/
     - this is a read-write directory
-- using Flatpak or Snap? Read [this](https://github.com/alemart/opensurge/blob/master/README.md).
+- using Flatpak or Snap? Read [this](https://github.com/alemart/opensurge/blob/master/README).
 
 On macOS, the folder can be found:
 
@@ -72,7 +72,7 @@ On macOS, the folder can be found:
 - in ~/Library/opensurge2d/opensurge/
 - you might also use the Unix installation folder (e.g., /usr/share/games/opensurge)
 
-![An example: .lev files in the levels/ folder. Your actual setup may vary](img/levels-folder.png)
+![An example: .lev files in the levels/ folder. Your actual setup may vary](/images/levels-folder.png)
 
 The Editor
 ----------
@@ -84,7 +84,7 @@ Go to the Stage Selection screen (at the options menu) and choose the "Hello" le
 > [!TIP]
 > You can edit almost every level by pressing F12 during the game. If you're editing an official level (i.e., the levels that come with the game), do **NOT** save your changes. This operation is irreversible!
 
-![Options screen: entering the Stage Select](img/stage-select.png)
+![Options screen: entering the Stage Select](/images/stage-select.png)
 
 ### Basic usage
 
@@ -95,10 +95,10 @@ To play with the Level Editor, use the mouse to place objects on the screen and 
 > [!TIP]
 > - press F1 to see a table containing all commands you need to make a level
 > - press Ctrl+S to save your level
-> - when placing a brick on the level, you'll see many properties on the top bar of the editor (such as: type, behavior, size, etc.). These are explained in the [Bricksets](bricksets.md) article
+> - when placing a brick on the level, you'll see many properties on the top bar of the editor (such as: type, behavior, size, etc.). These are explained in the [Bricksets](bricksets) article
 
-![Brick palette](img/editor-brick-palette.png)
-![Entity palette](img/editor-entity-palette.png)
+![Brick palette](/images/editor-brick-palette.png)
+![Entity palette](/images/editor-entity-palette.png)
 
 Creating your level
 -------------------
@@ -107,18 +107,18 @@ Creating your level
 
 This is where creativity comes in. Now you should make your level by placing bricks and entities on the screen. When you're done, press Ctrl+S to save your level.
 
-For tips on how to create amazing levels, read our [Level Design Document](level-design.md).
+For tips on how to create amazing levels, read our [Level Design Document](level-design).
 
 ### Next steps
 
 Congratulations! You have created your first level! Level editing, however, is just the tip of the iceberg.
 
-Open Surge is a **full game engine** that allows you to create many types of 2D games, including: platformers, shooting & racing games, arcades, and so on. You can really go wild with your creativity and build up anything. In order to continue your studies, go to [Introduction to Modding](introduction.md).
+Open Surge is a **full game engine** that allows you to create many types of 2D games, including: platformers, shooting & racing games, arcades, and so on. You can really go wild with your creativity and build up anything. In order to continue your studies, go to [Introduction to Modding](introduction).
 
 If you have any questions, feel free to ask on the community.
 
 ### A challenge
 
-Open **themes/** folder and look for files with the .bg extension. These are level [Backgrounds](backgrounds.md) that are ready to be used in Open Surge. Pick one of them and replace the **bgtheme** field of the levels/hello.lev file. See what happens!
+Open **themes/** folder and look for files with the .bg extension. These are level [Backgrounds](backgrounds) that are ready to be used in Open Surge. Pick one of them and replace the **bgtheme** field of the levels/hello.lev file. See what happens!
 
-![Create amazing things!](img/editor-screenshot2.png)
+![Create amazing things!](/images/editor-screenshot2.png)

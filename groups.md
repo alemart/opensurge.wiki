@@ -67,7 +67,7 @@ startup ".default_startup"
 players "Surge" "Neon" "Charge"
 ```
 
-See also: [Level specification - grouptheme](level-specification.md#grouptheme).
+See also: [Level specification - grouptheme](level-specification#grouptheme).
 
 > [!TIP]
 > .grp files can be incredibly difficult to write if you attempt to write them by hand. The level editor offers a way to create them quite easily though. Simply create an empty level which you will place the selected objects into, save it, and then grab the coding out of the .lev file and format it to the above syntax. You must then repeat this for each group you wish to create.

@@ -32,7 +32,7 @@ Since there may be multiple setup scripts, you need to tell the engine which scr
 
 The *"Default Setup"* is a setup object that handles basic things: pause the game, quit the game, display the HUD (heads-up display), and so on.
 
-For more information on the structure of the .lev files, take a look at the [Level specification](level-specification.md#setup).
+For more information on the structure of the .lev files, take a look at the [Level specification](level-specification#setup).
 
 Templates
 ---------

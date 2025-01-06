@@ -4,13 +4,13 @@ JBlocks
 Overview
 --------
 
-JBlocks is a tool developed by TheSeventhEmerald for creating [brickset scripts](../learn/bricksets.md). It's able to pick the bricks from the image and save them to a .brk file. JBlocks is created with Java, so it will run in every operating system with Java installed.
+JBlocks is a tool developed by TheSeventhEmerald for creating [brickset scripts](bricksets). It's able to pick the bricks from the image and save them to a .brk file. JBlocks is created with Java, so it will run in every operating system with Java installed.
 
 - [Download JBlocks](https://download.tuxfamily.org/opensurge/misc/JBlocks1_0_4.jar)
 - [Original forum thread](https://forum.opensurge2d.org/viewtopic.php?id=1683)
 
-![JBlocks](img/jblocks1.png)
-![Editing a brickset with JBlocks](img/jblocks2.png)
+![JBlocks](/images/jblocks1.png)
+![Editing a brickset with JBlocks](/images/jblocks2.png)
 
 Usage
 -----
@@ -35,7 +35,7 @@ Download the executable JAR file. Once you have it, simply execute it to run the
 
 ### Collision masks
 
-Nowadays the engine support collision masks. This was not the case when JBlocks was originally developed. To work with them, you'll need to manually write the "mask" parameter in your .brk scripts, as described [here](../learn/bricksets.md#mask).
+Nowadays the engine support collision masks. This was not the case when JBlocks was originally developed. To work with them, you'll need to manually write the "mask" parameter in your .brk scripts, as described [here](bricksets#mask).
 
 > [!IMPORTANT]
 > Using collision masks is highly recommended!

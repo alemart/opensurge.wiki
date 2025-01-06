@@ -23,7 +23,7 @@ There are many ways of hacking Open Surge. We'll subdivide the hacking mechanism
 
 This is your starting point: learning how to use the level editor is the most basic skill to be used in Open Surge.
 
-We recommend reading: [How to make a level](how-to-make-a-level.md)
+We recommend reading: [How to make a level](how-to-make-a-level)
 
 ### Step 2: hacking the built-in game content
 
@@ -31,19 +31,19 @@ We recommend reading: [How to make a level](how-to-make-a-level.md)
 
 Once you learn how to edit existing levels and how to make new simple ones, you can take one step further and learn how to modify the built-in sprites. To put it succinctly, sprites are the graphics of the game.
 
-We recommend reading: [Sprites](sprites.md)
+We recommend reading: [Sprites](sprites)
 
 #### Hacking other game contents
 
 Not only sprites are modifiable. Other game contents such as sounds, texts and fonts can also be hacked.
 
-We recommend reading: [Quests](quests.md), [Translations & texts](translation-guide.md), [Fonts](fonts.md). Additional readings: [Sound effects](sound-effects.md), [Musics](musics.md)
+We recommend reading: [Quests](quests), [Translations & texts](translation-guide), [Fonts](fonts). Additional readings: [Sound effects](sound-effects), [Musics](musics)
 
 #### Creating your own characters
 
 Now that you've got basic hacking skills, you can learn how to create your own playable characters.
 
-We recommend reading: [Characters](characters.md). Additional reading: [User Input](user-input.md)
+We recommend reading: [Characters](characters). Additional reading: [User Input](user-input)
 
 ### Step 3: advanced level making
 
@@ -51,19 +51,19 @@ We recommend reading: [Characters](characters.md). Additional reading: [User Inp
 
 You already know how to use the level editor and how to modify the built-in game content, but what if you want to create whole new worlds? This demands a bit more of studying than the previous two steps.
 
-We recommend reading: [Bricksets](bricksets.md), [Backgrounds](backgrounds.md). Additional reading: [Level specification](level-specification.md)
+We recommend reading: [Bricksets](bricksets), [Backgrounds](backgrounds). Additional reading: [Level specification](level-specification)
 
 #### Creating levels like a pro
 
 Creating levels that are fun and engaging is a mixture of art and science. There are sound principles behind the level design process that are highly beneficial to your game. Getting to know these principles will take your levels to the next level ;)
 
-We recommend reading: [Level Design Document](level-design.md)
+We recommend reading: [Level Design Document](level-design)
 
 #### Configuring level entities
 
 Many level entities (items, baddies, bridges, bosses, and so on) are configurable: each on its own terms. Get a longer bridge, make a tougher boss, invent your own combination of things. The possibilities are endless!
 
-We recommend reading: [Setup scripts](setup-scripts.md)
+We recommend reading: [Setup scripts](setup-scripts)
 
 ### Step 4: scripting
 
@@ -81,4 +81,4 @@ Beyond scripting, the only way to change the way the game acts is to modify its 
 
 Regular users need not worry about the source code, as the mechanisms we talked about in the previous steps give enough power to make a wide range of games with ease. Open Surge is an open source game & engine written in C language. Programming experts may want to hack the source code directly to see how it works and to add new features to it. Those who want to port Open Surge to diverse hardware systems must also deal with the source code.
 
-Additional reading: [Compiling the Source Code](compiling-the-source-code.md), [Upgrading the engine](upgrading-the-engine.md)
+Additional reading: [Compiling the Source Code](compiling-the-source-code), [Upgrading the engine](upgrading-the-engine)

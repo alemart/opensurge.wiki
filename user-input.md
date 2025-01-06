@@ -129,7 +129,7 @@ The default layout is generally appropriate. If you want to change it, the layou
 
 | Xbox controller | Playstation controller |
 | --------------- | ---------------------- |
-| ![FIXME: upload schematic picture of a controller](img/gamepad-xinput-mapping.png) | ![Layout contributed by tangengot](img/gamepad-psx.png) |
+| ![FIXME: upload schematic picture of a controller](/images/gamepad-xinput-mapping.png) | ![Layout contributed by tangengot](/images/gamepad-psx.png) |
 | Add 1 to buttons, so that 1=A, 2=B, 3=X, 4=Y, 9=BACK, 10=START as in the [example](#input-maps) | Layout contributed by tangengot |
 
 ### Level editor
