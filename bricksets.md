@@ -369,4 +369,4 @@ behavior MARKER
 
 The `angle` parameter told the engine whether the brick was a floor, a wall, a ceiling, or a slope. 0º was usually flat ground, 90º a right wall, 180º a ceiling and 270º a left wall. Anything in between these values were slopes.
 
-Now, to calculate the angle, you used some basic math. The angle was measured from the positive x-axis. A plain floor would have 0º degrees. Simple walls/blocks (on which the player can't run through them, vertically) would also have an angle of 0º degrees. For slopes, function `atan2(y,x)` would return the angle.
+Now, to calculate the angle, you used some basic math. The angle was measured from the positive x-axis. A plain floor would have an angle of 0º. Simple walls/blocks (on which the player can't run through them, vertically) would also have an angle of 0º. For slopes, function `atan2(y,x)` would return the angle.
