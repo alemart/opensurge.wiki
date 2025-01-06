@@ -4,8 +4,6 @@ Bricksets
 Definitions
 -----------
 
-![Bricks being displayed in the level editor](/alemart/opensurge/wiki/img/brick-palette.png)
-
 In Open Surge, levels are built using elements called **bricks**. A brick is a reusable scenery element. Bricks may be: blocks, floors, walls, ceilings, movable platforms, trees, plants, decorative objects, and so on. Bricks are like tiles, but more flexible:
 
 - Bricks can be of varying sizes (whereas tiles have a fixed size)
@@ -14,14 +12,16 @@ In Open Surge, levels are built using elements called **bricks**. A brick is a r
 
 Bricks are imported into Open Surge via a **brickset**. If you want to create new scenery for new levels, you must first create a brickset. A brickset is composed of three elements: image, script and collision mask.
 
-### The brickset image
+![Bricks being displayed in the level editor](/alemart/opensurge/wiki/img/brick-palette.png)
 
-![A brickset image](/alemart/opensurge/wiki/img/brickset-sunshine.png)
+### The brickset image
 
 No brickset would ever exist without the image in which the bricks are drawn. This image features the artwork and may be organized in many ways. It's recommended to align the bricks to a 16x16 grid. This makes things convenient when designing levels and when creating the brickset script.
 
 > [!NOTE]
 > To ensure maximum compatibility with most video cards, brickset images must not exceed 4096x4096 pixels. That's more than enough for most cases, but if you ever run out of space, split the artwork into two or more images. Previously, the limit was 2048x2048 pixels. It was increased in Open Surge 0.5.2. Open Surge 0.2.0 (legacy) had no hard limit, but it was not hardware accelerated.
+
+![A brickset image](/alemart/opensurge/wiki/img/brickset-sunshine.png)
 
 ### The brickset script
 
@@ -53,9 +53,6 @@ Creating new scenery is related to creating new artwork. You may create the artw
 Design guidelines
 -----------------
 
-![A brickset created using these guidelines](/alemart/opensurge/wiki/img/brickset-waterworks.png)
-![Collision mask of a brickset](/alemart/opensurge/wiki/img/brickset-waterworks-mask.png)
-
 While you have great flexibility to design your brickset, experience shows that certain approaches work better than others. We present guidelines that increase the likelihood of creating a brickset that easy to use and easy to create.
 
 Divide the brickset into 3 parts (this division is conceptual):
@@ -81,6 +78,8 @@ The brickset image may be a .png image of size 1024x1024, 1024x2048, 2048x2048 o
 > Imaging software (such as [GIMP](https://www.gimp.org)) have the ability to work with grids. [Enable the 16x16 grid](https://docs.gimp.org/en/gimp-concepts-image-grid-and-guides.html) in your software. Activate the option [snap to grid](https://docs.gimp.org/en/gimp-view-snap-to-grid.html), so that your grid becomes "magnetic". You may create a separate grid of 128x128 pixels by drawing a custom image and display it on top of your brickset - in a separate layer - while you're working on your art.
 
 If you follow these guidelines, writing the brickset script (.brk file) will be a piece of cake and shouldn't take more than a few minutes. You may either [write the brickset script](#writing-the-brickset) yourself or [use automated tools](#using-automated-tools).
+
+![A brickset created using these guidelines](/alemart/opensurge/wiki/img/brickset-waterworks.png)
 
 Using automated tools
 ---------------------
@@ -157,8 +156,6 @@ The `type` will tell the physics core how to handle collisions with this brick.
 
 ### mask
 
-![Collision mask](/alemart/opensurge/wiki/img/brickset-sunshine-mask.png)
-
 A collision mask is a mechanism that specifies which parts of the bricks are solid and which parts aren't. This gives you a finer amount of control regarding how the collisions should be handled. Example: if you have a "grass" brick with lots of "spikes" on the top, most likely you don't want the "spiky" artifacts to affect the collisions. **Collision masks must always be smooth and should not have any "holes".**
 
 Usually, a collision mask is represented by a .png image with two colors only: magenta `rgb(255,0,255)` or transparent `rgba(0,0,0,0)` (if the pixel is non-solid) and black `rgb(0,0,0)` (if the pixel is solid). The collision mask image must be aligned with the brick image, so that the brick and its mask get to be **on the same position** (although they are on different images, they share the same position). If the brick is animated, the collision mask of the brick must be at the location of the first frame of the animation.
@@ -169,6 +166,8 @@ Even though creating a collision mask is optional, it's highly recommended to do
 // path to the mask image
 mask "images/brickset_mask.png"
 ```
+
+![Collision mask](/alemart/opensurge/wiki/img/brickset-sunshine-mask.png)
 
 ### zindex
 
