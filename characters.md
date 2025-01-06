@@ -205,7 +205,7 @@ What custom abilities can you add? Whatever you can imagine! Swimming, flying, c
 Example 2: Speedy the Rollerskater
 ----------------------------------
 
-![Speedy the Rolllerskater is swimming](/images/character-speedy-swimming.png)
+![Speedy the Rolllerskater is swimming](/alemart/opensurge/wiki/img/character-speedy-swimming.png)
 
 We now present [Speedy the Rollerskater](https://gamejolt.com/games/speedy-the-rollerskater/643064), an original character created by community member Synfigmaster91. In addition to the basic abilities of braking, rolling, etc., Speedy has a special ability of his own: he can swim. The following files are relevant to this character:
 
@@ -216,7 +216,7 @@ We now present [Speedy the Rollerskater](https://gamejolt.com/games/speedy-the-r
 
 *File: sprites/speedy.png*
 
-![Speedy the Rollerskater by Synfigmaster91 (CC-BY 3.0)](/images/character-speedy.png)
+![Speedy the Rollerskater by Synfigmaster91 (CC-BY 3.0)](/alemart/opensurge/wiki/img/character-speedy.png)
 
 *File: sprites/players/speedy.spr*
 

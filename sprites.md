@@ -18,7 +18,7 @@ How to create and modify sprites
 
 We'll learn by example. Consider the following *spritesheet*:
 
-![Batteries by svgmovement](/images/sprite-batteries.png)
+![Batteries by svgmovement](/alemart/opensurge/wiki/img/sprite-batteries.png)
 
 Batteries are used as collectible elements in the game.
 
@@ -79,7 +79,7 @@ Now that we've examined a sprite file and determined what each of the components
 > Changing sprite files makes a major change to the game. Make sure to backup your sprite files before you change them, so if something goes wrong, you will be able to restore the original functionality to the game. [Read below](#modifying-sprites-the-right-way) for a better way to do it.
 
 
-![Collectibles by lunarrush](/images/sprite-collectibles.png)
+![Collectibles by lunarrush](/alemart/opensurge/wiki/img/sprite-collectibles.png)
 
 We'll now edit sprites/items/collectibles.spr and modify the Collectible sprite:
 
@@ -209,9 +209,9 @@ sprite "Power Pluggy"
 }
 ```
 
-![Power Pluggy by Alexandre](/images/sprite-power-pluggy1.png)
+![Power Pluggy by Alexandre](/alemart/opensurge/wiki/img/sprite-power-pluggy1.png)
 
 Let's see it in action ;)
 
-![Power Pluggy in action!](/images/sprite-power-pluggy2.png)
-![See how it rotates?](/images/sprite-power-pluggy3.png)
+![Power Pluggy in action!](/alemart/opensurge/wiki/img/sprite-power-pluggy2.png)
+![See how it rotates?](/alemart/opensurge/wiki/img/sprite-power-pluggy3.png)

@@ -83,7 +83,7 @@ Nowadays the Open Surge Engine is much more customizable, and the built-in level
 
 Whenever you're playing on any level, press F12 to activate/deactivate the editor. See also: [How to make a level](how-to-make-a-level).
 
-![Level editor](/images/editor.png)
+![Level editor](/alemart/opensurge/wiki/img/editor.png)
 
 Commands
 --------

@@ -24,7 +24,7 @@ There are two kinds of bitmap fonts: monospaced and flexible.
 
 A monospaced bitmap font is a font in which all characters have the same size. Example:
 
-![A monospaced bitmap font by Clint Bellanger (CC0)](/images/font-monospace.png)
+![A monospaced bitmap font by Clint Bellanger (CC0)](/alemart/opensurge/wiki/img/font-monospace.png)
 
 You may then open a simple text editor and save the following script to fonts/small.fnt (this file name doesn't affect the font):
 
@@ -51,7 +51,7 @@ font "small"
 
 Since Open Surge 0.5.0, you may also work with flexible fonts: bitmap fonts having characters of different sizes. You must specify the rectangle of each character individually. Although these fonts require a denser definition script, they usually provide more aesthetically pleasing results.
 
-![Good Neighbors font by Clint Bellanger (CC0)](/images/font-good-neighbors.png)
+![Good Neighbors font by Clint Bellanger (CC0)](/alemart/opensurge/wiki/img/font-good-neighbors.png)
 
 In the example below, the parameters are as follows:
 
@@ -430,7 +430,7 @@ In addition, you may set different font sizes for different languages. This may 
 
 Multilingual support is available since Open Surge 0.5.1.
 
-![Game menu in Korean](/images/translation-multilingual.png)
+![Game menu in Korean](/alemart/opensurge/wiki/img/translation-multilingual.png)
 
 Adding and modifying text
 -------------------------

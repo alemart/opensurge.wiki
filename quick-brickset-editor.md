@@ -14,8 +14,8 @@ The example below is a large brickset with animations, special behaviors and mor
 
 - [Waterworks Zone Example](https://docs.google.com/spreadsheets/d/1_PsvCNw0XdwY3r-Z6bud1ieszi8_N1f0S9B9X8eTUUs/edit?usp=sharing)
 
-![The Viewer tab](/images/quick-brickset-editor1.png)
-![Waterworks Zone Example](/images/quick-brickset-editor2.png)
+![The Viewer tab](/alemart/opensurge/wiki/img/quick-brickset-editor1.png)
+![Waterworks Zone Example](/alemart/opensurge/wiki/img/quick-brickset-editor2.png)
 
 Usage
 -----

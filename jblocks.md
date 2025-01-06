@@ -9,8 +9,8 @@ JBlocks is a tool developed by TheSeventhEmerald for creating [brickset scripts]
 - [Download JBlocks](https://download.tuxfamily.org/opensurge/misc/JBlocks1_0_4.jar)
 - [Original forum thread](https://forum.opensurge2d.org/viewtopic.php?id=1683)
 
-![JBlocks](/images/jblocks1.png)
-![Editing a brickset with JBlocks](/images/jblocks2.png)
+![JBlocks](/alemart/opensurge/wiki/img/jblocks1.png)
+![Editing a brickset with JBlocks](/alemart/opensurge/wiki/img/jblocks2.png)
 
 Usage
 -----

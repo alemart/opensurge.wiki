@@ -13,7 +13,7 @@ This is a quick practical introduction to the built-in Level Editor. You'll be a
 > [!TIP]
 > Prefer using the latest stable release of the Open Surge Engine to make a game.
 
-![Welcome to the Level Editor!](/images/editor-screenshot1.png)
+![Welcome to the Level Editor!](/alemart/opensurge/wiki/img/editor-screenshot1.png)
 
 ### Level files
 
@@ -72,7 +72,7 @@ On macOS, the folder can be found:
 - in ~/Library/opensurge2d/opensurge/
 - you might also use the Unix installation folder (e.g., /usr/share/games/opensurge)
 
-![An example: .lev files in the levels/ folder. Your actual setup may vary](/images/levels-folder.png)
+![An example: .lev files in the levels/ folder. Your actual setup may vary](/alemart/opensurge/wiki/img/levels-folder.png)
 
 The Editor
 ----------
@@ -84,7 +84,7 @@ Go to the Stage Selection screen (at the options menu) and choose the "Hello" le
 > [!TIP]
 > You can edit almost every level by pressing F12 during the game. If you're editing an official level (i.e., the levels that come with the game), do **NOT** save your changes. This operation is irreversible!
 
-![Options screen: entering the Stage Select](/images/stage-select.png)
+![Options screen: entering the Stage Select](/alemart/opensurge/wiki/img/stage-select.png)
 
 ### Basic usage
 
@@ -97,8 +97,8 @@ To play with the Level Editor, use the mouse to place objects on the screen and 
 > - press Ctrl+S to save your level
 > - when placing a brick on the level, you'll see many properties on the top bar of the editor (such as: type, behavior, size, etc.). These are explained in the [Bricksets](bricksets) article
 
-![Brick palette](/images/editor-brick-palette.png)
-![Entity palette](/images/editor-entity-palette.png)
+![Brick palette](/alemart/opensurge/wiki/img/editor-brick-palette.png)
+![Entity palette](/alemart/opensurge/wiki/img/editor-entity-palette.png)
 
 Creating your level
 -------------------
@@ -121,4 +121,4 @@ If you have any questions, feel free to ask on the community.
 
 Open **themes/** folder and look for files with the .bg extension. These are level [Backgrounds](backgrounds) that are ready to be used in Open Surge. Pick one of them and replace the **bgtheme** field of the levels/hello.lev file. See what happens!
 
-![Create amazing things!](/images/editor-screenshot2.png)
+![Create amazing things!](/alemart/opensurge/wiki/img/editor-screenshot2.png)

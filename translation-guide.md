@@ -105,13 +105,13 @@ LEV_DEMO_3                  "<color=$COLOR_TITLE>Unleash your creativity!</color
 
 This is the result:
 
-![The message displayed in the game](/images/translation-message.png)
+![The message displayed in the game](/alemart/opensurge/wiki/img/translation-message.png)
 
 ### Adding new glyphs
 
 It's possible that the default fonts shipped with the game do not include the glyphs required to translate the game to your language. If this is the case, you will need to add a new font that include those glyphs. Article [Fonts](fonts#multilingual-support) describes in detail how to add new fonts to the game and how to configure them for your translation.
 
-![Game menu in Korean](/images/translation-multilingual.png)
+![Game menu in Korean](/alemart/opensurge/wiki/img/translation-multilingual.png)
 
 ### Country flags
 
