@@ -1,6 +1,7 @@
 # Game
 * [Download](https://opensurge2d.org)
 * [Community](https://discord.gg/w8JqM7m)
+* [Wiki](Home)
 * [Donate](https://opensurge2d.org/contribute)
 # Getting started
 * [Introduction](introduction)
