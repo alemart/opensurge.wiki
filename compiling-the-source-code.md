@@ -108,13 +108,12 @@ zlib can be obtained from <http://zlib.net>
 ```sh
 wget https://zlib.net/zlib-1.2.13.tar.gz  
 tar xvzf zlib-1.2.13.tar.gz && cd zlib-1.2.13  
-# ./configure --prefix=$ALLEGRO_DEPS_FOLDER --static && make # skip this (not win32)  
+# ./configure --prefix=$ALLEGRO_DEPS_FOLDER --static && make && make install # skip this (not win32)  
 sed -e s/"PREFIX ="/"PREFIX = ${TOOLSET}-"/ -i win32/Makefile.gcc  
 BINARY_PATH=${ALLEGRO_DEPS_FOLDER}/bin \  
   INCLUDE_PATH=${ALLEGRO_DEPS_FOLDER}/include \  
   LIBRARY_PATH=${ALLEGRO_DEPS_FOLDER}/lib \  
   make -f win32/Makefile.gcc install  
-make install  
 cd ..
 ```
 
