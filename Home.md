@@ -22,4 +22,4 @@ Open Surge Wiki
 
 - [Translation guide](translation-guide)
 - [Upgrading the engine](upgrading-the-engine)
-- [Compiling the source code](compiling-the-source-code.png)
+- [Compiling the source code](compiling-the-source-code)
