@@ -10,6 +10,7 @@ Open Surge Wiki
 - [Download the game](https://opensurge2d.org)
 - [Join the community](https://discord.gg/w8JqM7m)
 - [Support the project](https://opensurge2d.org/contribute)
+- [Legacy wiki](https://opensurge.miraheze.org)
 
 ### MODs
 
